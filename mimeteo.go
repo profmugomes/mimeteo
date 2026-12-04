@@ -18,11 +18,12 @@ import (
 	c "profmugomes/mimeteo/controls"
 
 	"github.com/profmugomes/mgcolumnview/v3"
+	"github.com/profmugomes/mgdialogbox/v3"
 	"github.com/profmugomes/mgsettings/v5"
 	"github.com/profmugomes/mgsmartflow/v3"
 )
 
-const VERSION_APP = "4.0.0"
+const VERSION_APP = "4.0.1"
 
 var a fyne.App
 
@@ -106,17 +107,21 @@ func main() {
 		estado := strings.Split(config.GetString("estado", "SP"), " - ")
 		if len(estado) > 0 && cboCidade.Selected != "" {
 			lat, log, _ := c.BuscarLocalizacaoPorNome(cboCidade.Selected, estado[0])
-			tempo, _ := c.BuscarClima(lat, log)
-			sClimaAtual := c.ClimaAtual(tempo)
-			sClimaDataAtual := strings.Split(sClimaAtual[0],"T")
-			cvTempAtual.RemoveAll()
-			cvTempAtual.AddRow([]string{sClimaDataAtual[0], sClimaAtual[1], sClimaAtual[2], sClimaAtual[3]})
+			tempo, err := c.BuscarClima(lat, log)
+			if err != nil {
+				mgdialogbox.NewAlert(a, "MiMeteo", "Não foi possível consultar a previsão do tempo", true, "Continuar", nil)
+			} else {
+				sClimaAtual := c.ClimaAtual(tempo)
+				sClimaDataAtual := strings.Split(sClimaAtual[0],"T")
+				cvTempAtual.RemoveAll()
+				cvTempAtual.AddRow([]string{sClimaDataAtual[0], sClimaAtual[1], sClimaAtual[2], sClimaAtual[3]})
 
-			sClimaProximo, _ := c.PrevisaoDiaria(tempo, 6)
-			cvTempProximo.RemoveAll()
+				sClimaProximo, _ := c.PrevisaoDiaria(tempo, 6)
+				cvTempProximo.RemoveAll()
 
-			for _, row := range sClimaProximo {
-				cvTempProximo.AddRow(strings.Split(row, " | "))
+				for _, row := range sClimaProximo {
+					cvTempProximo.AddRow(strings.Split(row, " | "))
+				}
 			}
 		}
 	})

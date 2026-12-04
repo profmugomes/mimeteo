@@ -5,6 +5,7 @@ go 1.27.4
 require (
 	fyne.io/fyne/v2 v2.8.3
 	github.com/profmugomes/mgcolumnview/v3 v3.0.0
+	github.com/profmugomes/mgdialogbox/v3 v3.0.0
 	github.com/profmugomes/mgsettings/v5 v5.0.0
 	github.com/profmugomes/mgsmartflow/v3 v3.0.0
 )

@@ -55,6 +55,8 @@ github.com/pmezard/go-difflib v1.0.0 h1:4DBwDE0NGyQoBHbLQYPwSUPoCMWR5BEzIk/f1lZb
 github.com/pmezard/go-difflib v1.0.0/go.mod h1:iKH77koFhYxTK1pcRnkKkqfTogsbg7gZNVY4sRDYZ/4=
 github.com/profmugomes/mgcolumnview/v3 v3.0.0 h1:lpLnVfKaen/xMYlGjzmbg0SpTKj1MQI9TxiVQp/3ADw=
 github.com/profmugomes/mgcolumnview/v3 v3.0.0/go.mod h1:JsACB4hTDUfi2DRdCUt4q6kzPclTeCM+IL+J37QcVI4=
+github.com/profmugomes/mgdialogbox/v3 v3.0.0 h1:ftWrx3aTlWDEusIkOiDCGT//FFjl7ok+u6sWBspnYPg=
+github.com/profmugomes/mgdialogbox/v3 v3.0.0/go.mod h1:t0RI0/eMyivkjNpFWgGV1UPXGgkm6FLRot79es17yUA=
 github.com/profmugomes/mgsettings/v5 v5.0.0 h1:Nbte1Q/w36A2slPYO8q3Ppk1U0Bh7h5rxgPk2hcE4X8=
 github.com/profmugomes/mgsettings/v5 v5.0.0/go.mod h1:0xRulDC6uwN1ruk19hFUsUO2wr4Xoxwif9bk3u8xjOU=
 github.com/profmugomes/mgsmartflow/v3 v3.0.0 h1:hHhOY0g+4FPzBhDSlgqi00qO+fLxK0HPQ/E7+ZxOwPA=
