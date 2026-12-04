@@ -1,23 +1,22 @@
 # MiMeteo
 
-MiMeteo é um software para ver a previsão do tempo no Brasil através das APIs do IBGE e Open-Meteo.
+MiMeteo é um software para ver a previsão do tempo no Brasil.
 
-## Apoie
+---
 
-* https://github.com/sponsors/profmugomes
-
-## Informações
-
- - [Repositório MiMeteo](https://github.com/profmugomes/mimeteo)
-
-## Requerimento do Sistema
+## 🧩 System Requirement
 
 ### Linux
 
-- Lubuntu 24.04 LTS ou superior
+ - Ubuntu 26.04 or higher
+ - Graphics: GPU with OpenGL support (required for 3D acceleration)
 
-No Lubuntu 24.04 requer o gambas3-gb-gtk3-x11.
+### Windows
 
+- Windows 10 or higher
+- Graphics: GPU with OpenGL support (required for 3D acceleration)
+
+---
 ## 👤 Autor
 
 **Murilo Gomes**
